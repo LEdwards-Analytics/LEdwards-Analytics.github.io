@@ -406,7 +406,7 @@ ol li::before { content: counter(item) "."; color: var(--primary); font-weight: 
 .collapsible:hover { background-color: #f1f3f5; }
 .dark .collapsible:hover { background-color: #232a34; }
 .collapsible:after { content: '\002B'; color: var(--primary); font-weight: bold; margin-left: 5px; transition: 0.3s; }
-.active:after { content: "\2212"; transform: rotate(90deg); }
+.collapsible.active:after { content: "\2212"; transform: rotate(90deg); }
 .collapsible-content { padding: 0 18px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; background-color: var(--card-bg); border-radius: 0 0 10px 10px; }
 .collapsible-content-inner { padding: 20px 0; }
 
